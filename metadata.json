@@ -1,0 +1,6 @@
+{
+  "name": "ALL IN ONE RESULT",
+  "description": "ALL IN ONE RESULT - Latest Government Jobs, Exam Results, Admit Cards, Answer Keys, Admissions, Syllabus, Documents and Student Tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
